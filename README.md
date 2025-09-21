@@ -1,3 +1,4 @@
+# how to run? in terminal write "jupyter lab"
 # LLM Engineering - Master AI and LLMs
 
 ## Your 8 week journey to proficiency starts today
